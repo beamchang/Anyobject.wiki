@@ -30,9 +30,9 @@ Welcome to the Anyobject wiki!
 
 ## `[项目日期]`
 
- 计划提测日期:2017.12.8
+> 计划提测日期:2017.12.8
 
- 实际提测日期:2017.12.8
+> 实际提测日期:2017.12.8
 
 ## `[测试情况]`
 
@@ -40,4 +40,4 @@ Welcome to the Anyobject wiki!
 
 ## `[开发分支]`
 
- iOS / PicoocInternationaliOS / master_developer
+> iOS / PicoocInternationaliOS / master_developer
