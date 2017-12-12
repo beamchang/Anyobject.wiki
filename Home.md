@@ -12,7 +12,7 @@ Welcome to the Anyobject wiki!
 
 ## `[开发人员]`
 
- 常晓栋
+ XXX
 
 ## `[提测内容]`
 
@@ -41,3 +41,5 @@ Welcome to the Anyobject wiki!
 ## `[开发分支]`
 
 > iOS / PicoocInternationaliOS / master_developer
+
+> 路径链接：
