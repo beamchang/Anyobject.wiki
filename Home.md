@@ -3,16 +3,16 @@ Welcome to the Anyobject wiki!
 提测邮件
 
 
-国际版 V3.4.2 提测申请
+主程序 V3.8.3 提测申请
 ==============
 
 ## `[项目名称]`
 
-  国际版 v3.4.2
+  v3.8.3
 
 ## `[开发人员]`
 
- XXX
+ 崔汉秀、常晓栋
 
 ## `[提测内容]`
 
@@ -40,6 +40,6 @@ Welcome to the Anyobject wiki!
 
 ## `[开发分支]`
 
-> iOS / PicoocInternationaliOS / master_developer
+> iOS / Picooc / master_developer
 
 > 路径链接：
